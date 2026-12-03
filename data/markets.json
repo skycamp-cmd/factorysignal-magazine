@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T16:50:24Z",
+ "updatedAt": "2026-12-03T21:00:18Z",
  "markets": [
   {
    "id": "682705",
@@ -20,7 +20,7 @@
    "event": "fed-decision-in-december-20260729232808632",
    "eventTitle": "Fed Decision in December?",
    "endDate": "2026-12-09T23:59:00Z",
-   "last": 1.0,
+   "last": 1.2,
    "addedAt": "2026-10-29T05:45:42Z",
    "status": "live"
   },
@@ -50,18 +50,6 @@
    "status": "live"
   },
   {
-   "id": "701501",
-   "q": "비트코인이 2026년 12월 31일까지 5만 5천 달러까지 떨어질까?",
-   "en": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-   "cat": "코인",
-   "event": "what-price-will-bitcoin-hit-before-2027",
-   "eventTitle": "What price will Bitcoin hit in 2026?",
-   "endDate": "2027-01-01T05:00:00Z",
-   "last": 52.5,
-   "addedAt": "2026-11-21T02:22:59Z",
-   "status": "live"
-  },
-  {
    "id": "4620900",
    "q": "연준이 2026년에 기준금리를 추가 인상할까?",
    "en": "Another Fed rate hike in 2026?",
@@ -69,7 +57,7 @@
    "event": "another-fed-rate-hike-in-2026",
    "eventTitle": "Another Fed rate hike in 2026?",
    "endDate": "2026-12-10T04:59:00Z",
-   "last": 98.4,
+   "last": 98.6,
    "addedAt": "2026-11-21T02:22:59Z",
    "status": "live"
   },
@@ -81,7 +69,7 @@
    "event": "ai-bubble-burst-by",
    "eventTitle": "AI bubble burst by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 12.7,
+   "last": 12.0,
    "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
@@ -105,7 +93,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 3.2,
+   "last": 3.6,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -117,9 +105,36 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 19.4,
+   "last": 21.6,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
+  },
+  {
+   "id": "701502",
+   "q": "비트코인이 2026년 12월 31일까지 4만 5천 달러로 떨어질까?",
+   "en": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "cat": "코인",
+   "event": "what-price-will-bitcoin-hit-before-2027",
+   "eventTitle": "What price will Bitcoin hit in 2026?",
+   "endDate": "2027-01-01T05:00:00Z",
+   "last": 36.7,
+   "addedAt": "2026-12-03T21:00:18Z",
+   "status": "live"
+  },
+  {
+   "id": "701501",
+   "q": "비트코인이 2026년 12월 31일까지 5만 5천 달러까지 떨어질까?",
+   "en": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+   "cat": "코인",
+   "event": "what-price-will-bitcoin-hit-before-2027",
+   "eventTitle": "What price will Bitcoin hit in 2026?",
+   "endDate": "2027-01-01T05:00:00Z",
+   "last": 52.5,
+   "addedAt": "2026-11-21T02:22:59Z",
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 52.5,
+   "resolvedAt": "2026-12-03T21:00:18Z"
   },
   {
    "id": "4906128",
