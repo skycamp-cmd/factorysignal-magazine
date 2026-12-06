@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T02:55:35Z",
+ "updatedAt": "2026-12-06T02:22:52Z",
  "markets": [
   {
    "id": "682705",
@@ -20,7 +20,7 @@
    "event": "fed-decision-in-december-20260729232808632",
    "eventTitle": "Fed Decision in December?",
    "endDate": "2026-12-09T23:59:00Z",
-   "last": 1.8,
+   "last": 1.5,
    "addedAt": "2026-10-29T05:45:42Z",
    "status": "live"
   },
@@ -45,7 +45,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 77.0,
+   "last": 76.5,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -57,7 +57,7 @@
    "event": "another-fed-rate-hike-in-2026",
    "eventTitle": "Another Fed rate hike in 2026?",
    "endDate": "2026-12-10T04:59:00Z",
-   "last": 98.2,
+   "last": 98.4,
    "addedAt": "2026-11-21T02:22:59Z",
    "status": "live"
   },
@@ -69,7 +69,7 @@
    "event": "ai-bubble-burst-by",
    "eventTitle": "AI bubble burst by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 29.0,
+   "last": 30.5,
    "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
@@ -93,7 +93,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 2.8,
+   "last": 2.6,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -105,7 +105,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 22.0,
+   "last": 22.6,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -117,7 +117,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 36.6,
+   "last": 37.6,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
