@@ -3,7 +3,7 @@
 
 모든 페이지 <head>에 <!-- OG:START --> ... <!-- OG:END --> 묶음을 넣거나 갱신한다.
   - 기사: 제목·요약·카드 사진(fs:photo, 없으면 대표 이미지)
-  - 그 밖의 페이지: 페이지 제목·설명 + 대표 이미지(images/og-delphi.png)
+  - 그 밖의 페이지: 페이지 제목·설명 + 대표 이미지(images/og-vox.png)
 publish.py가 발행·인덱스 재생성 때마다 부른다. 처음 한 번은 전체에 돌린다:
 
     py -3 og.py          articles/*.html 전체 갱신
@@ -18,9 +18,9 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 ARTICLES = os.path.join(HERE, "..", "articles")
 ORIGIN = "https://magazine.kisi1.com"
-DEFAULT_IMAGE = ORIGIN + "/images/og-delphi.png"
+DEFAULT_IMAGE = ORIGIN + "/images/og-vox.png"
 START, END = "<!-- OG:START -->", "<!-- OG:END -->"
-SITE_NAME = "Delphi Magazine"
+SITE_NAME = "VOX Magazine"
 
 
 def _meta(text, name):
@@ -50,7 +50,7 @@ def apply(text, slug):
     """페이지 HTML에 공유 태그 묶음을 넣는다(있으면 바꾼다)."""
     t = re.search(r"<title>(.*?)</title>", text, re.S)
     title = html.unescape(t.group(1)).strip() if t else SITE_NAME
-    title = re.sub(r"\s+—\s+Delphi Magazine$", "", title) if slug != "index" else "Delphi Magazine — 세계는 몇 %로 보고 있을까"
+    title = re.sub(r"\s+—\s+VOX Magazine$", "", title) if slug != "index" else "VOX Magazine — 세계는 몇 %로 보고 있을까"
     desc = _meta(text, "description") or "지금 가장 뜨거운 질문 10개. 해외 예측시장 확률을 보고 예/아니오로 가상 예측해 보세요."
     photo = _meta(text, "fs:photo")
     is_article = bool(_meta(text, "fs:date") or _meta(text, "fs:market"))
