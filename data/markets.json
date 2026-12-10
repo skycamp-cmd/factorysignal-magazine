@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T05:52:16Z",
+ "updatedAt": "2026-12-10T09:44:52Z",
  "markets": [
   {
    "id": "682705",
@@ -10,18 +10,6 @@
    "endDate": "2026-10-28T03:59:00Z",
    "last": 30.5,
    "addedAt": "2026-10-20T07:22:48Z",
-   "status": "live"
-  },
-  {
-   "id": "3215007",
-   "q": "2026년 12월 회의 후 연준이 기준금리를 동결할까?",
-   "en": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-   "cat": "경제",
-   "event": "fed-decision-in-december-20260729232808632",
-   "eventTitle": "Fed Decision in December?",
-   "endDate": "2026-12-09T23:59:00Z",
-   "last": 1.4,
-   "addedAt": "2026-10-29T05:45:42Z",
    "status": "live"
   },
   {
@@ -45,20 +33,8 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 86.5,
+   "last": 90.5,
    "addedAt": "2026-11-20T02:22:06Z",
-   "status": "live"
-  },
-  {
-   "id": "4620900",
-   "q": "연준이 2026년에 기준금리를 추가 인상할까?",
-   "en": "Another Fed rate hike in 2026?",
-   "cat": "경제",
-   "event": "another-fed-rate-hike-in-2026",
-   "eventTitle": "Another Fed rate hike in 2026?",
-   "endDate": "2026-12-10T04:59:00Z",
-   "last": 98.4,
-   "addedAt": "2026-11-21T02:22:59Z",
    "status": "live"
   },
   {
@@ -69,7 +45,7 @@
    "event": "ai-bubble-burst-by",
    "eventTitle": "AI bubble burst by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 40.6,
+   "last": 28.2,
    "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
@@ -93,7 +69,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 2.8,
+   "last": 2.4,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -105,7 +81,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 25.0,
+   "last": 33.8,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -117,9 +93,63 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 17.0,
+   "last": 13.2,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
+  },
+  {
+   "id": "2363844",
+   "q": "조란 맘다니가 2026년 타임지 올해의 인물로 선정될까?",
+   "en": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+   "cat": "테크·문화",
+   "event": "time-person-of-the-year-2026",
+   "eventTitle": "TIME Person of the Year 2026",
+   "endDate": "2026-12-31T00:00:00Z",
+   "last": 81.5,
+   "addedAt": "2026-12-10T09:44:52Z",
+   "status": "live"
+  },
+  {
+   "id": "7561369",
+   "q": "12월 10일에 비트코인 가격이 4만 6천 달러 이상일까?",
+   "en": "Will the price of Bitcoin be above $46,000 on December 10?",
+   "cat": "코인",
+   "event": "bitcoin-above-on-december-10-2026",
+   "eventTitle": "Bitcoin above ___ on December 10?",
+   "endDate": "2026-12-10T17:00:00Z",
+   "last": 88.9,
+   "addedAt": "2026-12-10T09:44:52Z",
+   "status": "live"
+  },
+  {
+   "id": "3215007",
+   "q": "2026년 12월 회의 후 연준이 기준금리를 동결할까?",
+   "en": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+   "cat": "경제",
+   "event": "fed-decision-in-december-20260729232808632",
+   "eventTitle": "Fed Decision in December?",
+   "endDate": "2026-12-09T23:59:00Z",
+   "last": 1.4,
+   "addedAt": "2026-10-29T05:45:42Z",
+   "status": "resolved",
+   "outcome": "no",
+   "final": 1.4,
+   "resolvedAt": "2026-12-10T09:44:52Z"
+  },
+  {
+   "id": "4620900",
+   "q": "연준이 2026년에 기준금리를 추가 인상할까?",
+   "en": "Another Fed rate hike in 2026?",
+   "cat": "경제",
+   "event": "another-fed-rate-hike-in-2026",
+   "eventTitle": "Another Fed rate hike in 2026?",
+   "endDate": "2026-12-10T04:59:00Z",
+   "last": 98.4,
+   "addedAt": "2026-11-21T02:22:59Z",
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 98.4,
+   "resolvedAt": "2026-12-10T09:44:52Z"
   },
   {
    "id": "701502",
