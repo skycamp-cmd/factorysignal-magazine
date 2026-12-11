@@ -1,17 +1,6 @@
 {
- "updatedAt": "2026-12-10T09:44:52Z",
+ "updatedAt": "2026-12-11T10:55:36Z",
  "markets": [
-  {
-   "id": "682705",
-   "q": "베냐민 네타냐후가 차기 이스라엘 총리가 될까?",
-   "en": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-   "cat": "정치·세계",
-   "event": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-   "endDate": "2026-10-28T03:59:00Z",
-   "last": 30.5,
-   "addedAt": "2026-10-20T07:22:48Z",
-   "status": "live"
-  },
   {
    "id": "6828351",
    "q": "루이지애나-라피엣 레이진 케이전스가 UNCW 시호크스를 이길까?",
@@ -45,7 +34,7 @@
    "event": "ai-bubble-burst-by",
    "eventTitle": "AI bubble burst by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 28.2,
+   "last": 65.8,
    "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
@@ -69,7 +58,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 2.4,
+   "last": 2.9,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -81,7 +70,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 33.8,
+   "last": 40.0,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -93,9 +82,59 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 13.2,
+   "last": 15.5,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
+  },
+  {
+   "id": "6053357",
+   "q": "주파 복싱 스페셜 이벤트: 퓨리가 조슈아를 이길까?",
+   "en": "Will Fury beat Joshua? (Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main))",
+   "cat": "스포츠",
+   "event": "zuffa-fury-joshu-2026-12-11",
+   "eventTitle": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+   "endDate": "2026-12-12T04:59:00Z",
+   "last": 59.5,
+   "addedAt": "2026-12-11T10:55:36Z",
+   "status": "live"
+  },
+  {
+   "id": "7698335",
+   "q": "스퍼스가 셀틱스를 이길까?",
+   "en": "Will Spurs beat Celtics? (Spurs vs. Celtics)",
+   "cat": "스포츠",
+   "event": "nba-sas-bos-2026-12-11",
+   "eventTitle": "Spurs vs. Celtics",
+   "endDate": "2026-12-12T01:00:00Z",
+   "last": 53.5,
+   "addedAt": "2026-12-11T10:55:36Z",
+   "status": "live"
+  },
+  {
+   "id": "7580428",
+   "q": "12월 11일 비트코인 가격이 4만 6,000달러 이상일까?",
+   "en": "Will the price of Bitcoin be above $46,000 on December 11?",
+   "cat": "코인",
+   "event": "bitcoin-above-on-december-11-2026",
+   "eventTitle": "Bitcoin above ___ on December 11?",
+   "endDate": "2026-12-11T17:00:00Z",
+   "last": 78.5,
+   "addedAt": "2026-12-11T10:55:36Z",
+   "status": "live"
+  },
+  {
+   "id": "682705",
+   "q": "베냐민 네타냐후가 차기 이스라엘 총리가 될까?",
+   "en": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+   "cat": "정치·세계",
+   "event": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+   "endDate": "2026-10-28T03:59:00Z",
+   "last": 30.5,
+   "addedAt": "2026-10-20T07:22:48Z",
+   "status": "resolved",
+   "outcome": "no",
+   "final": 30.5,
+   "resolvedAt": "2026-12-11T10:55:36Z"
   },
   {
    "id": "2363844",
@@ -107,7 +146,10 @@
    "endDate": "2026-12-31T00:00:00Z",
    "last": 81.5,
    "addedAt": "2026-12-10T09:44:52Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "no",
+   "final": 81.5,
+   "resolvedAt": "2026-12-11T10:55:36Z"
   },
   {
    "id": "7561369",
@@ -119,7 +161,10 @@
    "endDate": "2026-12-10T17:00:00Z",
    "last": 88.9,
    "addedAt": "2026-12-10T09:44:52Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 88.9,
+   "resolvedAt": "2026-12-11T10:55:36Z"
   },
   {
    "id": "3215007",
