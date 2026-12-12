@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T10:55:36Z",
+ "updatedAt": "2026-12-12T11:12:11Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 90.5,
+   "last": 91.5,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -34,7 +34,7 @@
    "event": "ai-bubble-burst-by",
    "eventTitle": "AI bubble burst by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 65.8,
+   "last": 49.0,
    "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
@@ -58,7 +58,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 2.9,
+   "last": 2.2,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -70,7 +70,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 40.0,
+   "last": 36.4,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -82,8 +82,44 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 15.5,
+   "last": 9.8,
    "addedAt": "2026-12-05T02:55:35Z",
+   "status": "live"
+  },
+  {
+   "id": "7393476",
+   "q": "2026년 12월 15일까지 이란 영공이 전면 폐쇄될까?",
+   "en": "Iran full airspace closure by December 15, 2026?",
+   "cat": "정치·세계",
+   "event": "iran-full-airspace-closure-byptptpt-20260625195253028",
+   "eventTitle": "Iran full airspace closure by...?",
+   "endDate": "2026-12-16T04:59:00Z",
+   "last": 62.2,
+   "addedAt": "2026-12-12T11:12:11Z",
+   "status": "live"
+  },
+  {
+   "id": "7611455",
+   "q": "12월 12일에 비트코인 가격이 4만 8천 달러 이상일까?",
+   "en": "Will the price of Bitcoin be above $48,000 on December 12?",
+   "cat": "코인",
+   "event": "bitcoin-above-on-december-12-2026",
+   "eventTitle": "Bitcoin above ___ on December 12?",
+   "endDate": "2026-12-12T17:00:00Z",
+   "last": 25.0,
+   "addedAt": "2026-12-12T11:12:11Z",
+   "status": "live"
+  },
+  {
+   "id": "7638252",
+   "q": "12월 13일에 이더리움 가격이 1,500달러 이상일까?",
+   "en": "Will the price of Ethereum be above $1,500 on December 13?",
+   "cat": "코인",
+   "event": "ethereum-above-on-december-13-2026",
+   "eventTitle": "Ethereum above ___ on December 13?",
+   "endDate": "2026-12-13T17:00:00Z",
+   "last": 18.0,
+   "addedAt": "2026-12-12T11:12:11Z",
    "status": "live"
   },
   {
@@ -96,7 +132,10 @@
    "endDate": "2026-12-12T04:59:00Z",
    "last": 59.5,
    "addedAt": "2026-12-11T10:55:36Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "no",
+   "final": 59.5,
+   "resolvedAt": "2026-12-12T11:12:11Z"
   },
   {
    "id": "7698335",
@@ -108,7 +147,10 @@
    "endDate": "2026-12-12T01:00:00Z",
    "last": 53.5,
    "addedAt": "2026-12-11T10:55:36Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "no",
+   "final": 53.5,
+   "resolvedAt": "2026-12-12T11:12:11Z"
   },
   {
    "id": "7580428",
@@ -120,7 +162,10 @@
    "endDate": "2026-12-11T17:00:00Z",
    "last": 78.5,
    "addedAt": "2026-12-11T10:55:36Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 78.5,
+   "resolvedAt": "2026-12-12T11:12:11Z"
   },
   {
    "id": "682705",
