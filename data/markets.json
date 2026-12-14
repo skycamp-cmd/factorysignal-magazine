@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T09:08:18Z",
+ "updatedAt": "2026-12-14T09:32:10Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 92.5,
+   "last": 90.5,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -34,7 +34,7 @@
    "event": "ai-bubble-burst-by",
    "eventTitle": "AI bubble burst by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 50.3,
+   "last": 48.0,
    "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
@@ -58,7 +58,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 2.2,
+   "last": 1.8,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -70,7 +70,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 41.0,
+   "last": 53.0,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -82,7 +82,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 9.0,
+   "last": 10.0,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
@@ -94,8 +94,20 @@
    "event": "iran-full-airspace-closure-byptptpt-20260625195253028",
    "eventTitle": "Iran full airspace closure by...?",
    "endDate": "2026-12-16T04:59:00Z",
-   "last": 29.8,
+   "last": 24.4,
    "addedAt": "2026-12-12T11:12:11Z",
+   "status": "live"
+  },
+  {
+   "id": "7762431",
+   "q": "KK 차차크 94가 OKK 베오그라드를 이길까?",
+   "en": "Will Kk Cacak 94 beat OKK Beograd? (Kk Cacak 94 vs. OKK Beograd)",
+   "cat": "스포츠",
+   "event": "bkkls-kk13-okk-2026-12-12",
+   "eventTitle": "Kk Cacak 94 vs. OKK Beograd",
+   "endDate": "2026-12-19T17:00:00Z",
+   "last": 50.5,
+   "addedAt": "2026-12-13T09:08:18Z",
    "status": "live"
   },
   {
@@ -108,19 +120,10 @@
    "endDate": "2026-12-13T17:00:00Z",
    "last": 27.5,
    "addedAt": "2026-12-12T11:12:11Z",
-   "status": "live"
-  },
-  {
-   "id": "7762431",
-   "q": "KK 차차크 94가 OKK 베오그라드를 이길까?",
-   "en": "Will Kk Cacak 94 beat OKK Beograd? (Kk Cacak 94 vs. OKK Beograd)",
-   "cat": "스포츠",
-   "event": "bkkls-kk13-okk-2026-12-12",
-   "eventTitle": "Kk Cacak 94 vs. OKK Beograd",
-   "endDate": "2026-12-19T17:00:00Z",
-   "last": 51.5,
-   "addedAt": "2026-12-13T09:08:18Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "no",
+   "final": 27.5,
+   "resolvedAt": "2026-12-14T09:32:10Z"
   },
   {
    "id": "7611455",
