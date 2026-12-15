@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T09:32:10Z",
+ "updatedAt": "2026-12-15T15:27:21Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 90.5,
+   "last": 91.5,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -34,7 +34,7 @@
    "event": "ai-bubble-burst-by",
    "eventTitle": "AI bubble burst by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 48.0,
+   "last": 86.0,
    "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
@@ -58,7 +58,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 1.8,
+   "last": 1.7,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -70,7 +70,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 53.0,
+   "last": 10.8,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -82,7 +82,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 10.0,
+   "last": 15.3,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
@@ -108,7 +108,8 @@
    "endDate": "2026-12-19T17:00:00Z",
    "last": 50.5,
    "addedAt": "2026-12-13T09:08:18Z",
-   "status": "live"
+   "status": "live",
+   "pending": true
   },
   {
    "id": "7638252",
