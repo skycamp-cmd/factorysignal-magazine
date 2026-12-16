@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:27:21Z",
+ "updatedAt": "2026-12-16T09:31:09Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,20 +22,8 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 91.5,
+   "last": 90.5,
    "addedAt": "2026-11-20T02:22:06Z",
-   "status": "live"
-  },
-  {
-   "id": "691340",
-   "q": "2026년 12월 31일까지 AI 버블이 붕괴할까?",
-   "en": "AI bubble burst in 2026?",
-   "cat": "경제",
-   "event": "ai-bubble-burst-by",
-   "eventTitle": "AI bubble burst by...?",
-   "endDate": "2027-01-01T04:59:00Z",
-   "last": 86.0,
-   "addedAt": "2026-11-22T01:22:51Z",
    "status": "live"
   },
   {
@@ -70,7 +58,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 10.8,
+   "last": 5.2,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -82,7 +70,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 15.3,
+   "last": 21.0,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
@@ -110,6 +98,45 @@
    "addedAt": "2026-12-13T09:08:18Z",
    "status": "live",
    "pending": true
+  },
+  {
+   "id": "3215012",
+   "q": "2027년 1월 회의 이후 연준 기준금리가 동결될까?",
+   "en": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "cat": "경제",
+   "event": "fed-decision-in-january-20260729233815502",
+   "eventTitle": "Fed Decision in January?",
+   "endDate": "2027-01-28T04:59:00Z",
+   "last": 21.5,
+   "addedAt": "2026-12-16T09:31:09Z",
+   "status": "live"
+  },
+  {
+   "id": "6999516",
+   "q": "12월 31일까지 젠슨 황의 불륜이 4건 보도될까?",
+   "en": "Will 4 Jensen Huang affairs be reported by December 31?",
+   "cat": "경제",
+   "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+   "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
+   "endDate": "2027-01-01T04:59:00Z",
+   "last": 32.5,
+   "addedAt": "2026-12-16T09:31:09Z",
+   "status": "live"
+  },
+  {
+   "id": "691340",
+   "q": "2026년 12월 31일까지 AI 버블이 붕괴할까?",
+   "en": "AI bubble burst in 2026?",
+   "cat": "경제",
+   "event": "ai-bubble-burst-by",
+   "eventTitle": "AI bubble burst by...?",
+   "endDate": "2027-01-01T04:59:00Z",
+   "last": 86.0,
+   "addedAt": "2026-11-22T01:22:51Z",
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 86.0,
+   "resolvedAt": "2026-12-16T09:31:09Z"
   },
   {
    "id": "7638252",
