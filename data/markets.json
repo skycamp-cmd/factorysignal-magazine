@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T01:47:46Z",
+ "updatedAt": "2026-12-18T00:41:15Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 93.5,
+   "last": 92.0,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -46,7 +46,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 1.7,
+   "last": 2.8,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -58,7 +58,7 @@
    "event": "highest-grossing-movie-in-2026",
    "eventTitle": "Highest grossing movie in 2026?",
    "endDate": "2027-01-08T04:59:00Z",
-   "last": 2.8,
+   "last": 1.2,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -72,18 +72,6 @@
    "endDate": "2027-01-01T05:00:00Z",
    "last": 12.2,
    "addedAt": "2026-12-05T02:55:35Z",
-   "status": "live"
-  },
-  {
-   "id": "7393476",
-   "q": "2026년 12월 15일까지 이란 영공이 전면 폐쇄될까?",
-   "en": "Iran full airspace closure by December 15, 2026?",
-   "cat": "정치·세계",
-   "event": "iran-full-airspace-closure-byptptpt-20260625195253028",
-   "eventTitle": "Iran full airspace closure by...?",
-   "endDate": "2026-12-16T04:59:00Z",
-   "last": 24.4,
-   "addedAt": "2026-12-12T11:12:11Z",
    "status": "live"
   },
   {
@@ -107,7 +95,7 @@
    "event": "fed-decision-in-january-20260729233815502",
    "eventTitle": "Fed Decision in January?",
    "endDate": "2027-01-28T04:59:00Z",
-   "last": 20.5,
+   "last": 16.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -119,9 +107,36 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 35.0,
+   "last": 43.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
+  },
+  {
+   "id": "2772252",
+   "q": "어벤져스: 둠스데이에서 로키가 죽을까?",
+   "en": "Will Loki die in Avengers: Doomsday?",
+   "cat": "테크·문화",
+   "event": "who-will-die-in-avengers-doomsday-20260701214257877",
+   "eventTitle": "Who will die in Avengers: Doomsday?",
+   "endDate": "2026-12-19T04:59:00Z",
+   "last": 52.0,
+   "addedAt": "2026-12-18T00:41:15Z",
+   "status": "live"
+  },
+  {
+   "id": "7393476",
+   "q": "2026년 12월 15일까지 이란 영공이 전면 폐쇄될까?",
+   "en": "Iran full airspace closure by December 15, 2026?",
+   "cat": "정치·세계",
+   "event": "iran-full-airspace-closure-byptptpt-20260625195253028",
+   "eventTitle": "Iran full airspace closure by...?",
+   "endDate": "2026-12-16T04:59:00Z",
+   "last": 24.4,
+   "addedAt": "2026-12-12T11:12:11Z",
+   "status": "resolved",
+   "outcome": "no",
+   "final": 24.4,
+   "resolvedAt": "2026-12-18T00:41:15Z"
   },
   {
    "id": "691340",
