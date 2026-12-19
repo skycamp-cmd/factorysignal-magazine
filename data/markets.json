@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:41:15Z",
+ "updatedAt": "2026-12-19T00:35:43Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 92.0,
+   "last": 92.5,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -46,7 +46,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 2.8,
+   "last": 1.6,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -70,7 +70,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 12.2,
+   "last": 8.2,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
@@ -95,7 +95,7 @@
    "event": "fed-decision-in-january-20260729233815502",
    "eventTitle": "Fed Decision in January?",
    "endDate": "2027-01-28T04:59:00Z",
-   "last": 16.5,
+   "last": 15.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -107,7 +107,7 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 43.5,
+   "last": 30.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
