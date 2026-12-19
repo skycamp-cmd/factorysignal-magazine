@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T00:35:43Z",
+ "updatedAt": "2026-12-19T23:54:36Z",
  "markets": [
   {
    "id": "6828351",
@@ -70,7 +70,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 8.2,
+   "last": 5.2,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
@@ -107,7 +107,7 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 30.5,
+   "last": 39.0,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
