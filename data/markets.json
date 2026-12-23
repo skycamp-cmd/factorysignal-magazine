@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:42:06Z",
+ "updatedAt": "2026-12-23T01:26:57Z",
  "markets": [
   {
    "id": "6828351",
@@ -46,7 +46,7 @@
    "event": "kim-jong-un-visits-china-by",
    "eventTitle": "Kim Jong Un visits China by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 1.4,
+   "last": 1.2,
    "addedAt": "2026-12-01T09:58:04Z",
    "status": "live"
   },
@@ -70,7 +70,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 6.2,
+   "last": 3.4,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
@@ -107,7 +107,7 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 59.0,
+   "last": 54.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -119,7 +119,7 @@
    "event": "boxing-paul-doumbe-2026-12-24",
    "eventTitle": "Boxing: Jake Paul vs. Cédric Doumbé",
    "endDate": "2026-12-25T04:59:00Z",
-   "last": 67.0,
+   "last": 69.5,
    "addedAt": "2026-12-22T02:42:06Z",
    "status": "live"
   },
