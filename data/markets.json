@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:30:40Z",
+ "updatedAt": "2026-12-25T01:23:52Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 95.0,
+   "last": 94.5,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -70,7 +70,7 @@
    "event": "what-price-will-bitcoin-hit-before-2027",
    "eventTitle": "What price will Bitcoin hit in 2026?",
    "endDate": "2027-01-01T05:00:00Z",
-   "last": 2.4,
+   "last": 1.4,
    "addedAt": "2026-12-05T02:55:35Z",
    "status": "live"
   },
@@ -107,8 +107,20 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 66.0,
+   "last": 68.5,
    "addedAt": "2026-12-16T09:31:09Z",
+   "status": "live"
+  },
+  {
+   "id": "1107582",
+   "q": "미국이 12월 31일까지 쿠바를 공격할까?",
+   "en": "US strike on Cuba by December 31?",
+   "cat": "정치·세계",
+   "event": "us-strike-on-cuba-by",
+   "eventTitle": "US military action against Cuba by...?",
+   "endDate": "2027-01-01T04:59:00Z",
+   "last": 8.5,
+   "addedAt": "2026-12-25T01:23:52Z",
    "status": "live"
   },
   {
@@ -121,7 +133,10 @@
    "endDate": "2026-12-25T04:59:00Z",
    "last": 71.5,
    "addedAt": "2026-12-22T02:42:06Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "no",
+   "final": 71.5,
+   "resolvedAt": "2026-12-25T01:23:52Z"
   },
   {
    "id": "2772252",
