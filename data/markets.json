@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:23:52Z",
+ "updatedAt": "2026-12-26T01:15:18Z",
  "markets": [
   {
    "id": "6828351",
@@ -95,7 +95,7 @@
    "event": "fed-decision-in-january-20260729233815502",
    "eventTitle": "Fed Decision in January?",
    "endDate": "2027-01-28T04:59:00Z",
-   "last": 11.5,
+   "last": 10.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -107,7 +107,7 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 68.5,
+   "last": 70.0,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -119,7 +119,7 @@
    "event": "us-strike-on-cuba-by",
    "eventTitle": "US military action against Cuba by...?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 8.5,
+   "last": 18.2,
    "addedAt": "2026-12-25T01:23:52Z",
    "status": "live"
   },
