@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T01:15:32Z",
+ "updatedAt": "2026-12-29T03:43:45Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 94.5,
+   "last": 97.4,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -95,7 +95,7 @@
    "event": "fed-decision-in-january-20260729233815502",
    "eventTitle": "Fed Decision in January?",
    "endDate": "2027-01-28T04:59:00Z",
-   "last": 9.5,
+   "last": 11.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -107,8 +107,20 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 79.0,
+   "last": 79.5,
    "addedAt": "2026-12-16T09:31:09Z",
+   "status": "live"
+  },
+  {
+   "id": "7492171",
+   "q": "12월 29일 이스라엘이 레바논을 상대로 군사 행동을 할까?",
+   "en": "Israel military action against Lebanon on December 29?",
+   "cat": "정치·세계",
+   "event": "israel-military-action-against-lebanon-on-december-2026",
+   "eventTitle": "Israel military action against Lebanon on...?",
+   "endDate": "2026-12-30T04:59:00Z",
+   "last": 47.0,
+   "addedAt": "2026-12-29T03:43:45Z",
    "status": "live"
   },
   {
@@ -121,7 +133,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "last": 14.1,
    "addedAt": "2026-12-25T01:23:52Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 14.1,
+   "resolvedAt": "2026-12-29T03:43:45Z"
   },
   {
    "id": "7547086",
