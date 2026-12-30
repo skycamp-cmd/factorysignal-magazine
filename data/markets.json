@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T03:43:45Z",
+ "updatedAt": "2026-12-30T01:53:43Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 97.4,
+   "last": 97.5,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -107,7 +107,7 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 79.5,
+   "last": 74.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -121,7 +121,10 @@
    "endDate": "2026-12-30T04:59:00Z",
    "last": 47.0,
    "addedAt": "2026-12-29T03:43:45Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 47.0,
+   "resolvedAt": "2026-12-30T01:53:43Z"
   },
   {
    "id": "1107582",
