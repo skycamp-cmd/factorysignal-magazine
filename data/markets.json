@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T01:53:43Z",
+ "updatedAt": "2026-12-31T01:44:19Z",
  "markets": [
   {
    "id": "6828351",
@@ -22,7 +22,7 @@
    "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "eventTitle": "Israel x Iran ceasefire continues through...?",
    "endDate": "2026-12-31T20:29:00Z",
-   "last": 97.5,
+   "last": 95.1,
    "addedAt": "2026-11-20T02:22:06Z",
    "status": "live"
   },
@@ -107,8 +107,20 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 74.5,
+   "last": 78.5,
    "addedAt": "2026-12-16T09:31:09Z",
+   "status": "live"
+  },
+  {
+   "id": "8024415",
+   "q": "12월 31일에 비트코인 가격이 5만 2천 달러 이상일까?",
+   "en": "Will the price of Bitcoin be above $52,000 on December 31?",
+   "cat": "코인",
+   "event": "bitcoin-above-on-december-31-2026",
+   "eventTitle": "Bitcoin above ___ on December 31?",
+   "endDate": "2026-12-31T17:00:00Z",
+   "last": 25.1,
+   "addedAt": "2026-12-31T01:44:19Z",
    "status": "live"
   },
   {
