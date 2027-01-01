@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:44:19Z",
+ "updatedAt": "2027-01-01T01:55:51Z",
  "markets": [
   {
    "id": "6828351",
@@ -13,18 +13,6 @@
    "addedAt": "2026-11-14T01:28:21Z",
    "status": "live",
    "pending": true
-  },
-  {
-   "id": "3399468",
-   "q": "이스라엘과 이란의 휴전이 12월 31일까지 유지될까?",
-   "en": "Israel x Iran ceasefire continues through December 31?",
-   "cat": "정치·세계",
-   "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-   "eventTitle": "Israel x Iran ceasefire continues through...?",
-   "endDate": "2026-12-31T20:29:00Z",
-   "last": 95.1,
-   "addedAt": "2026-11-20T02:22:06Z",
-   "status": "live"
   },
   {
    "id": "2695678",
@@ -95,7 +83,7 @@
    "event": "fed-decision-in-january-20260729233815502",
    "eventTitle": "Fed Decision in January?",
    "endDate": "2027-01-28T04:59:00Z",
-   "last": 11.5,
+   "last": 8.5,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
   },
@@ -107,9 +95,48 @@
    "event": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
    "endDate": "2027-01-01T04:59:00Z",
-   "last": 78.5,
+   "last": 76.8,
    "addedAt": "2026-12-16T09:31:09Z",
    "status": "live"
+  },
+  {
+   "id": "8139997",
+   "q": "이스라엘과 이란의 휴전이 2027년 1월 2일까지 유지될까?",
+   "en": "Israel x Iran ceasefire continues through January 2, 2027?",
+   "cat": "정치·세계",
+   "event": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+   "eventTitle": "Israel x Iran ceasefire continues through...?",
+   "endDate": "2027-01-03T04:59:00Z",
+   "last": 81.0,
+   "addedAt": "2027-01-01T01:55:51Z",
+   "status": "live"
+  },
+  {
+   "id": "8039294",
+   "q": "1월 1일에 비트코인 가격이 4만 8천 달러 이상일까?",
+   "en": "Will the price of Bitcoin be above $48,000 on January 1?",
+   "cat": "코인",
+   "event": "bitcoin-above-on-january-1-2027",
+   "eventTitle": "Bitcoin above ___ on January 1?",
+   "endDate": "2027-01-01T17:00:00Z",
+   "last": 88.0,
+   "addedAt": "2027-01-01T01:55:51Z",
+   "status": "live"
+  },
+  {
+   "id": "3399468",
+   "q": "이스라엘과 이란의 휴전이 12월 31일까지 유지될까?",
+   "en": "Israel x Iran ceasefire continues through December 31?",
+   "cat": "정치·세계",
+   "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+   "eventTitle": "Israel x Iran ceasefire continues through...?",
+   "endDate": "2026-12-31T20:29:00Z",
+   "last": 95.1,
+   "addedAt": "2026-11-20T02:22:06Z",
+   "status": "resolved",
+   "outcome": "yes",
+   "final": 95.1,
+   "resolvedAt": "2027-01-01T01:55:51Z"
   },
   {
    "id": "8024415",
@@ -121,7 +148,10 @@
    "endDate": "2026-12-31T17:00:00Z",
    "last": 25.1,
    "addedAt": "2026-12-31T01:44:19Z",
-   "status": "live"
+   "status": "resolved",
+   "outcome": "no",
+   "final": 25.1,
+   "resolvedAt": "2027-01-01T01:55:51Z"
   },
   {
    "id": "7492171",
